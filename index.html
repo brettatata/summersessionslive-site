@@ -9,7 +9,10 @@
 <meta property="og:site_name" content="Summer Sessions Live Napa">
 <meta property="og:title" content="Summer Sessions is now Summer Sessions Live Napa">
 <meta property="og:description" content="Napa Valley's outdoor concert series steps forward under a new name, produced by Bay Area promoter STR Entertainment.">
-<meta property="og:image" content="https://summersessionslive.com/img/og.jpg">
+<meta property="og:image" content="https://summersessionslive.com/img/og-band.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Summer Sessions Live Napa, with line-drawn musicians">
 <meta property="og:url" content="https://summersessionslive.com/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
@@ -19,110 +22,256 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"Summer Sessions Live Napa","url":"https://summersessionslive.com/","logo":"https://summersessionslive.com/img/logo.png","sameAs":["https://www.instagram.com/summersessionslivenapa/"],"parentOrganization":{"@type":"Organization","name":"STR Entertainment","url":"https://str-ent.com/"}}
 </script>
+<meta name="theme-color" content="#f0cd7c">
 <style>
-  /* Heading font: Druk Wide (licensed web files in /fonts) */
-  @font-face{font-family:"Druk Wide";src:url(fonts/DrukWide-Bold-Web.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
-  @font-face{font-family:"Druk Wide";src:url(fonts/DrukWide-Heavy-Web.woff2) format("woff2");font-weight:900;font-style:normal;font-display:swap}
-  :root{--display:"Druk Wide","Arial Black",sans-serif;--navy:#293763;--navy2:#1d2747;--coral:#e99381;--cream:#fbf3ea;--paper:#f6efe4;--ink:#22263a;--soft:#d9cfc3}
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{background:var(--navy2);color:var(--cream);font-family:"Libre Franklin","Helvetica Neue",Arial,sans-serif;font-size:17px;line-height:1.75;-webkit-font-smoothing:antialiased}
-  img{display:block;max-width:100%}
-  a{color:inherit}
-  .wrap{width:min(760px,88vw);margin:0 auto}
+/* Heading font: Druk Wide (licensed web files in /fonts) */
+@font-face{font-family:"Druk Wide";src:url(fonts/DrukWide-Bold-Web.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Druk Wide";src:url(fonts/DrukWide-Heavy-Web.woff2) format("woff2");font-weight:900;font-display:swap}
+h2,h3{font-family:"Druk Wide","Arial Black",sans-serif;font-weight:700;line-height:1.08;text-transform:uppercase}
+.mid h2{font-weight:900}
+.k{display:block}
 
-  /* Hero */
-  .hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:5rem 0 6rem;background:var(--navy2) url(img/hero.jpg) 60% 55%/cover no-repeat;overflow:hidden}
-  .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 48%,rgba(20,24,44,.46) 0%,rgba(20,24,44,.24) 72%),linear-gradient(180deg,rgba(20,24,44,.2) 0%,rgba(20,24,44,0) 35%,rgba(20,24,44,.55) 100%)}
-  .hero .wrap{position:relative;z-index:1}
-  .hero .logo{width:min(400px,78vw);margin:0 auto 2.6rem;filter:drop-shadow(0 6px 24px rgba(0,0,0,.45))}
-  .kicker{font-family:var(--display);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--coral);font-weight:700;margin-bottom:1rem;text-shadow:0 1px 10px rgba(0,0,0,.6)}
-  h1,h2{font-family:var(--display);font-weight:700;line-height:1.08;letter-spacing:0;text-transform:uppercase}
-  .hero h1{font-weight:900;font-size:clamp(1.3rem,3.6vw,2.4rem);text-shadow:0 2px 18px rgba(0,0,0,.6)}
-  .hero .lede{margin:1.5rem auto 0;max-width:36em;font-size:clamp(1rem,1.7vw,1.13rem);text-shadow:0 1px 14px rgba(0,0,0,.7)}
-  .ctas{margin-top:2.4rem;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
-  .btn{display:inline-block;padding:.85rem 1.6rem;border-radius:999px;text-decoration:none;font-weight:600;font-size:.95rem;letter-spacing:.02em;transition:transform .15s ease,background .15s ease}
-  .btn:hover{transform:translateY(-1px)}
-  .btn.primary{background:var(--coral);color:var(--navy2)}
-  .btn.primary:hover{background:#f0a796}
-  .btn.ghost{border:1.5px solid rgba(251,243,234,.75);color:var(--cream);background:rgba(20,24,44,.25)}
-  .btn.ghost:hover{background:rgba(20,24,44,.5)}
-  .scroll{position:absolute;bottom:1.6rem;left:50%;transform:translateX(-50%);z-index:1;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--soft);text-decoration:none}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:#f0cd7c;color:#1f2a50;font-family:"Libre Franklin","Helvetica Neue",Arial,sans-serif;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.2em}
+a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.nb{white-space:nowrap}
+.dk{font-size:1em}
+/* first screen */
+.hero{position:relative;overflow:hidden;min-height:100vh;min-height:min(100svh,78vw);display:flex;align-items:center;justify-content:center;padding:4rem 0}
+.tower{position:absolute;bottom:0;width:22vw;height:auto}
+.l{left:2vw}.r{right:2vw;transform:scaleX(-1)}
+.row{display:none}
+.mid{width:min(46vw,86svh,860px)}
+.mid h1 img{width:100%;height:auto}
+.mid h2{margin:clamp(20px,3.6svh,38px) 0 clamp(12px,2.2svh,22px);font-size:clamp(22px,2.7vw,44px)}
+.mid p{font-size:clamp(16px,1.3vw,20px);line-height:1.6;max-width:36em}
+.lk{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.8rem;margin-top:clamp(20px,3.4svh,34px);font-weight:600}
+.btn{display:inline-block;padding:.8rem 1.4rem;background:#293763;color:#fff4e6;text-decoration:none}
+.btn:hover{background:#1d2747}
+.lk a:not(.btn){padding:.6rem 0}
+/* release */
+.more{background:#fff4e6}
+.in{max-width:1180px;margin:0 auto;padding:0 3vw}
+.more .in{padding-top:5rem;padding-bottom:4.5rem}
+.more h2{font-size:clamp(20px,2.9vw,38px)}
+.more .dek{font-size:19px;line-height:1.55;margin:1.2rem 0 2.4rem;max-width:36em}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:0 4.5rem}.cols p+p{margin-top:1.2rem}
+.more h3{font-size:16px;margin:2.2rem 0 .7rem}.cols div:last-child h3:first-child{margin-top:.2rem}
+.pull{margin:2.4rem 0;padding:1.7rem 0 1.6rem;border-top:3px solid #293763;border-bottom:1px solid #293763}
+.pull blockquote p{font-size:clamp(21px,1.9vw,26px);line-height:1.38;font-weight:600;text-indent:-.45em;padding-left:.45em}
+.pull blockquote p+p{margin-top:.8rem;text-indent:0}
+.pull figcaption{margin-top:1.2rem;padding-left:.6rem;font-size:16px;line-height:1.45}.pull figcaption strong{display:block}
+/* footer */
+footer{background:#293763;color:#fff4e6;overflow:hidden;padding:3.6rem 0 3rem}
+.parade{width:min(1180px,94vw);height:auto;margin:0 auto 2.6rem}
+footer .in{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem 4.5rem;align-items:start}
+.str{display:inline-flex;align-items:center;gap:.8rem;text-decoration:none}.str img{height:44px;width:auto}
+footer p{font-size:16px}footer p+p{margin-top:.35rem}.cr{margin-top:1.1rem!important}
+@media(max-width:1000px){
+ .hero{display:block;min-height:0;padding:1.4rem 0 0}
+ .tower{display:none}
+ .row{display:block;width:max(104vw,660px);height:auto}
+ .t{margin-left:-24px}.b{margin-left:min(0px,calc(100vw - 640px))}
+ .mid{width:88vw;max-width:560px;margin:0 auto;padding:1.7rem 0 2.4rem}
+ .mid h2{font-size:23px;margin:1.6rem 0 1rem}.mid p{font-size:17px}
+ .lk{display:flex;flex-direction:column;align-items:flex-start;gap:.3rem;margin-top:1.5rem}.btn{margin-bottom:.5rem}
+ .in{max-width:620px;padding:0 6vw}.more .in{padding-top:3.2rem;padding-bottom:3rem}
+ .cols{grid-template-columns:1fr}.cols div:last-child h3:first-child{margin-top:2.2rem}
+ .more h2{font-size:clamp(20px,6vw,30px)}
+ footer{padding:2.4rem 0 2.6rem}.parade{width:max(104vw,660px);margin:0 0 2rem -24px}
+ footer .in{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-  /* Band */
-  .band{background:var(--navy);padding:1.1rem 0;text-align:center;font-size:.95rem}
-  .band strong{color:var(--coral);font-weight:600}
-
-  /* Release */
-  article{background:var(--paper);color:var(--ink);padding:4.5rem 0 5rem}
-  article .kicker{text-shadow:none;color:#c4523c}
-  article h2.title{font-size:clamp(1.15rem,2.6vw,1.7rem);color:var(--navy);margin-bottom:1rem}
-  article .dek{font-style:italic;font-size:1.15rem;color:#5a5560;margin-bottom:2.6rem}
-  article p{margin-bottom:1.3rem}
-  article h2.sub{font-size:1rem;color:var(--navy);margin:2.8rem 0 1rem}
-  article a{color:#c4523c}
-  .end{text-align:center;margin-top:2.6rem;letter-spacing:.3em}
-
-  /* Footer */
-  footer{background:var(--navy2);padding:3.4rem 0 3rem;text-align:center;font-size:.92rem;color:var(--soft)}
-  footer .str{display:inline-flex;align-items:center;gap:.8rem;text-decoration:none;margin-bottom:1.4rem}
-  footer .str img{height:30px;width:auto}
-  footer p{margin:.35rem 0}
-  footer a{color:var(--cream)}
-  footer .small{margin-top:1.6rem;font-size:.8rem;opacity:.7}
-</style>
+/* top row: small musicians that drop in, sway and play as the page moves */
+body{overflow-x:clip}
+.top,.acts,.more{position:relative;overflow:hidden}
+.top{--c:min(88vw,560px);padding:1.2rem 0 2.4rem}
+.line{position:relative;width:var(--c);aspect-ratio:753.0/256.8;margin:0 auto}
+.m{transform-origin:50% 100%}.m img{width:100%;height:auto}.line .m{position:absolute}.fl img{transform:scaleX(-1)}
+.top .mid{position:relative;width:var(--c);max-width:none;margin:0 auto;padding:1.2rem 0 0}
+.top .mid h2{margin:1.3rem 0 .7rem;font-size:clamp(23px,2.1vw,30px)}.top .mid p{font-size:17px}
+.play .m{will-change:transform,opacity}
+.note{position:absolute;width:auto;pointer-events:none;z-index:1}
+/* musicians at the sides: --f is their width, and it always fits the empty margin */
+.f{position:absolute;pointer-events:none;width:calc(var(--f)*var(--k,1))}
+.f.a{left:var(--e)}.f.b{right:var(--e)}
+.wide{display:none}
+@media(min-width:800px){
+ .wide{display:block}.slim{display:none!important}
+ .top{--f:min(165px,13.5vw,(100vw - 560px)/2 - 30px);--e:max(12px,(100vw - 560px)/4 - var(--f)/2)}
+ .more{--f:min(155px,13.5vw,(100vw - 540px)/2 - 30px);--e:max(12px,(100vw - 540px)/4 - var(--f)/2)}
+}
+@media(min-width:1001px){
+ .top{--c:min(560px,80svh)}.line{width:min(var(--c),74svh)}
+ .top .lk{flex-direction:row;align-items:center;gap:.8rem 1.8rem}
+ .more .in{max-width:none;width:min(940px,100vw - 330px);padding-left:0;padding-right:0}
+ .cols .pair+h3{margin-top:.2rem}.more h3{font-size:15px}
+ .more h2{font-size:clamp(19px,2.35vw,34px)}.cols{gap:0 3.4rem}
+ .more{--f:min(155px,(100vw - min(940px,100vw - 330px))/2 - 36px);--e:max(14px,(100vw - min(940px,100vw - 330px))/4 - var(--f)/2)}
+}
+@media(max-width:1000px){.more h2{font-size:clamp(20px,6vw,22px)}}
+/* phones: the same musicians stand where the text leaves room */
+.top .slim{width:min(73px,18vw);right:0;bottom:.3rem}@media(max-width:345px){.top .slim{display:none}}
+.pair{position:relative;height:150px;margin:1.6rem 0 .4rem}.pair .f{height:150px;width:calc(150px*var(--r));bottom:0}.pair .a{left:0}.pair .b{right:0}
+/* who has played */
+.acts{background:#293763;color:#fff4e6;padding:0 0 clamp(2.8rem,5vw,4.4rem)}
+/* the lawn at night, full width: the lineup title sits in the sky and the crowd fades into the names */
+.night{position:relative;overflow:hidden;height:clamp(640px,56vw,max(640px,96vh));height:clamp(640px,56vw,max(640px,96svh));padding-top:clamp(2.6rem,4.4vw,4.2rem);background:#00141e}
+.lawn{position:absolute;left:0;top:9%;width:100%;height:100%;object-fit:cover;object-position:62% 50%;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14%);mask-image:linear-gradient(180deg,transparent 0,#000 14%)}.play .lawn{will-change:transform}
+.night::after{content:"";position:absolute;left:0;right:0;top:0;bottom:-1px;background:linear-gradient(180deg,rgba(6,18,29,.4) 0,rgba(6,18,29,0) 45%,rgba(41,55,99,0) 78%,#293763 100%)}
+.night .hd{z-index:2}.acts .note{z-index:3}
+.acts .cap{position:absolute;z-index:2;left:6vw;right:6vw;bottom:1rem;max-width:none;margin:0;text-align:center;font-size:15px;line-height:1.4}
+.acts .hd{position:relative;width:min(88vw,940px);margin:0 auto;text-align:center;--h:clamp(118px,16vw,210px)}
+.acts h2{font-size:clamp(20px,3vw,40px)}.acts h2 .k,.acts h2.dk,.acts h2 .dk{justify-content:center}.acts .k{flex-wrap:nowrap;white-space:nowrap}
+.acts p{font-size:17px;line-height:1.55;max-width:25em;margin:.9rem auto 0}
+.acts .f{height:var(--h);width:calc(var(--h)*var(--r));bottom:0}.acts .a{left:0}.acts .b{right:0}
+.acts button{font:600 16px "Libre Franklin",Arial,sans-serif;color:inherit;background:rgba(6,18,29,.45);border:1px solid #aab2d6;min-height:44px;padding:0 1.2rem;cursor:pointer;visibility:hidden;margin:1.4rem auto 0;display:block}
+.play .acts button{visibility:visible}.acts button:focus-visible{outline:3px solid #f0cd7c;outline-offset:3px}
+.rows{margin-top:clamp(1rem,1.8vw,1.6rem);display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(.55rem,.8vw,.8rem)}
+.rows ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:.5em 1.1em;padding:0 6vw;font-size:clamp(15px,2.5vw,36px);line-height:1.1}
+@media(max-width:1000px){.rows ul{font-size:clamp(15px,3.8vw,26px)}}
+@media(max-width:799px){.acts .hd{padding-bottom:0}.acts button{margin:calc(var(--h)*.56) auto calc(var(--h)*.24)}}
+.rows li{flex:none;max-width:100%}.rows svg{max-width:100%}
+.rows div:nth-child(3n+1){color:#f0cd7c}.rows div:nth-child(3n+2){color:#fff4e6}.rows div:nth-child(3n){color:#ee9f8c}
+.play .rows div{display:flex;width:max-content;will-change:transform}
+.play .rows ul{flex:none;flex-wrap:nowrap;justify-content:flex-start;padding:0;gap:0}.play .rows li{max-width:none;padding-right:1.1em}.play .rows svg{max-width:none}
+/* footer: the band runs edge to edge and marches across as you scroll */
+.march{overflow:hidden;margin:0 0 2.4rem;--p:min(150vw,max(700px,30vw))}
+.march>div{display:flex;width:max-content;margin-left:calc(var(--p)*-1)}.play .march>div{will-change:transform}
+.tile{position:relative;flex:none;width:var(--p);aspect-ratio:994.2/256.8}.tile .m{position:absolute}
+footer{padding-top:3rem}
+.rows ul{font-family:"Druk Wide","Arial Black",sans-serif;font-weight:900;text-transform:uppercase}.rows li{white-space:nowrap}.acts .k{display:block}</style>
 </head>
 <body>
-
-<section class="hero">
-  <div class="wrap">
-    <img class="logo" src="img/logo.png" alt="Summer Sessions Live Napa">
-    <p class="kicker">New name. Same vibes.</p>
-    <h1>Summer Sessions is now Summer Sessions Live Napa</h1>
-    <p class="lede">Same team, same lawn at The Meritage Resort and Spa, and the same warm nights of world-class live music and comedy, now produced by STR Entertainment. First 2027 artists and on-sale dates are coming in the new year.</p>
-    <div class="ctas">
-      <a class="btn primary" href="#announcement">Read the announcement</a>
-      <a class="btn ghost" href="https://www.instagram.com/summersessionslivenapa/" target="_blank" rel="noopener">Follow @summersessionslivenapa</a>
-    </div>
-  </div>
-  <a class="scroll" href="#announcement">Scroll</a>
+<header class="top">
+ <div class="line"><div class="m" data-m="sax" style="left:0.0%;top:7.87%;width:22.35%"><img src="img/sax.svg" width="421" height="591" alt=""></div><div class="m" data-m="wine" style="left:20.97%;top:9.83%;width:19.48%"><img src="img/wine.svg" width="378" height="597" alt=""></div><div class="m" data-m="flute" style="left:41.35%;top:15.51%;width:23.14%"><img src="img/flute.svg" width="444" height="553" alt=""></div><div class="m" data-m="keys" style="left:63.46%;top:26.8%;width:21.05%"><img src="img/keys.svg" width="396" height="470" alt=""></div><div class="m" data-m="guitar" style="left:80.78%;top:0.0%;width:19.22%"><img src="img/guitar.svg" width="452" height="802" alt=""></div></div>
+ <div class="mid"><h1><img src="img/logo-navy.png" width="2000" height="693" alt="Summer Sessions Live Napa"></h1>
+  <h2><span class="k">New name.</span> <span class="k">Same vibes.</span></h2>
+  <p>Same team, same lawn at The Meritage Resort and Spa, and the same warm nights of world-class live music and comedy, now produced by STR Entertainment. First 2027 artists and <span class="nb">on-sale</span> dates are coming in the new year.</p>
+  <div class="lk"><a class="btn" href="#announcement">Read the announcement</a><a href="https://www.instagram.com/summersessionslivenapa/" target="_blank" rel="noopener">@summersessionslivenapa</a></div><div class="f b slim" style="--r:0.712;"><div class="m fl" data-m="sax"><img src="img/sax.svg" width="421" height="591" alt=""></div></div></div>
+ <div class="f a wide" style="--r:0.564;top:9%"><div class="m" data-m="guitar"><img src="img/guitar.svg" width="452" height="802" alt=""></div></div><div class="f b wide" style="--r:0.803;top:13%"><div class="m" data-m="flute"><img src="img/flute.svg" width="444" height="553" alt=""></div></div><div class="f a wide" style="--r:0.843;bottom:3%"><div class="m" data-m="keys"><img src="img/keys.svg" width="396" height="470" alt=""></div></div><div class="f b wide" style="--r:0.712;bottom:3%;--k:.96"><div class="m fl" data-m="sax"><img src="img/sax.svg" width="421" height="591" alt=""></div></div>
+</header>
+<section class="acts" aria-labelledby="acts"><div class="night"><img class="lawn" src="img/lawn-night.webp" width="2000" height="1120" alt="A night show on the Village Lawn, with string lights over the crowd and a lit stage">
+ <div class="hd"><h2 id="acts"><span class="k">Legends who’ve</span> <span class="k">played the lawn</span></h2>
+ <p>Past Summer Sessions performers, 2023 to 2026. First 2027 artists are coming in the new year.</p><button type="button" id="hold">Pause names</button>
+ <div class="f a" style="--r:0.712;"><div class="m" data-m="sax"><img src="img/sax-gold.svg" width="421" height="591" alt=""></div></div><div class="f b" style="--r:0.564;"><div class="m" data-m="guitar"><img src="img/guitar-gold.svg" width="452" height="802" alt=""></div></div></div>
+ <p class="cap">The Village Lawn at The Meritage Resort and Spa, Napa, California</p></div>
+ <div class="rows"><div><ul><li>Willie Nelson &amp; Family</li><li>Black Pumas</li><li>Grace Jones</li><li>Bill Burr</li><li>Tower of Power</li><li>Juanes</li><li>The Revivalists</li><li>Judy Collins</li><li>Jon B.</li><li>Dawes</li><li>Marlon Wayans</li></ul></div><div><ul><li>Diana Ross</li><li>Violent Femmes</li><li>Dwight Yoakam</li><li>Raphael Saadiq</li><li>Pink Martini</li><li>Cheap Trick</li><li>Fishbone</li><li>Chris Tucker</li><li>Los Tucanes de Tijuana</li><li>Anuhea</li></ul></div><div><ul><li>The Beach Boys</li><li>Trombone Shorty &amp; Orleans Avenue</li><li>Primus</li><li>Mavis Staples</li><li>John Mulaney</li><li>Santigold</li><li>Don McLean</li><li>Dave Koz</li><li>Lettuce</li><li>Switchfoot</li></ul></div><div><ul><li>Emmylou Harris</li><li>Babyface</li><li>Kool &amp; The Gang</li><li>Young the Giant</li><li>Sheila E.</li><li>Boz Scaggs</li><li>Thievery Corporation</li><li>Jim Gaffigan</li><li>Boney James</li><li>Little Feat</li><li>Rick Springfield</li></ul></div><div><ul><li>George Clinton &amp; Parliament-Funkadelic</li><li>Daryl Hall</li><li>Kehlani</li><li>The Head and the Heart</li><li>Gipsy Kings</li><li>Big Boi</li><li>Belinda Carlisle</li><li>Chris Botti</li><li>Tash Sultana</li><li>Lalah Hathaway</li></ul></div><div><ul><li>David Lee Roth</li><li>Morris Day and the Time</li><li>Snarky Puppy</li><li>Gregory Porter</li><li>Joe Russo’s Almost Dead</li><li>Three Dog Night</li><li>Bill Murray</li><li>Howard Jones</li><li>Intocable</li><li>Air Supply</li><li>Umphrey’s McGee</li></ul></div></div>
 </section>
-
-<div class="band">The 2027 season is coming. <strong>First artists and on-sale dates in the new year.</strong></div>
-
-<article id="announcement">
-  <div class="wrap">
-    <p class="kicker">News</p>
-    <h2 class="title">Summer Sessions is now Summer Sessions Live Napa</h2>
-    <p class="dek">Napa Valley's outdoor concert series steps forward under a new name, produced by Bay Area promoter STR Entertainment.</p>
-
-    <p><strong>NAPA, CA (December 18, 2026)</strong> – The outdoor concert series that brings live music to the Village Lawn at The Meritage Resort and Spa has a new name: Summer Sessions Live Napa. The series is produced by <a href="https://str-ent.com/">STR Entertainment</a>, a Bay Area promoter that has worked behind the scenes on Summer Sessions, Oxbow RiverStage, and other Bay Area properties.</p>
-    <p>For fans, nothing about the experience changes. It's the same team, the same lawn among the vineyards, and the same warm nights of world-class live entertainment. The new name shines a spotlight on what we love to do: bringing live music and comedy to Napa.</p>
-    <p><em>"Summer Sessions has always been about one thing: great live music and comedy on a beautiful summer night in Napa Valley," </em>said Ken Tesler, Managing Director, STR Entertainment. <em>"Summer Sessions Live Napa puts a clear name on what our fans already love, and we can't wait to share what's coming in 2027."</em></p>
-    <p>The 2027 season will bring improved seating, upgraded guest experiences, and more world-class artists to the Village Lawn. Full details, including the first artists and on-sale dates, will be announced in the new year.</p>
-
-    <h2 class="sub">About STR Entertainment</h2>
-    <p>STR Entertainment takes its name from a simple invitation: stop and smell the roses. An independent concert promoter, STR was born during the pandemic shutdown, when live music had to find new ways to reach people, producing drive-in concerts on the East Coast. STR then brought that spirit west, producing outdoor concerts at Charles Krug Winery in St. Helena, partnering on the Oxbow RiverStage concerts in downtown Napa, and producing Summer Sessions at The Meritage Resort for the past four seasons. At its heart, STR is about taking the time for what matters: great music, good company and nights worth remembering.</p>
-
-    <h2 class="sub">About Summer Sessions Live Napa</h2>
-    <p>Summer Sessions Live Napa is a multi-genre outdoor concert series held each season on the Village Lawn at The Meritage Resort and Spa in Napa, California. Each season presents world-class performers spanning rock, jazz, R&amp;B, comedy, Latin and more, bringing world-class live entertainment to the heart of Napa Valley.</p>
-
-    <h2 class="sub">Media Contact</h2>
-    <p>Brett Ruffenach, <br>Marketing Director, STR Entertainment<br><a href="mailto:brett@str-ent.com">brett@str-ent.com</a><br>520-904-7343</p>
-
-    <p class="end">###</p>
-  </div>
+<main class="more" id="announcement"><article class="in">
+ <h2><span class="k">Summer Sessions is now</span> <span class="k">Summer Sessions Live Napa</span></h2>
+ <p class="dek">Napa Valley's outdoor concert series steps forward under a new name, produced by Bay Area promoter STR Entertainment.</p>
+ <div class="cols"><div><p><strong>NAPA, CA (December 18, 2026)</strong> – The outdoor concert series that brings live music to the Village Lawn at The Meritage Resort and Spa has a new name: Summer Sessions Live Napa. The series is produced by <a href="https://str-ent.com/" target="_blank" rel="noopener">STR Entertainment</a>, a Bay Area promoter that has worked behind the scenes on Summer Sessions, Oxbow RiverStage, and other Bay Area properties.</p><p>For fans, nothing about the experience changes. It's the same team, the same lawn among the vineyards, and the same warm nights of world-class live entertainment. The new name shines a spotlight on what we love to do: bringing live music and comedy to Napa.</p><figure class="pull"><blockquote><p>“Summer Sessions has always been about one thing: great live music and comedy on a beautiful summer night in Napa Valley.</p><p>Summer Sessions Live Napa puts a clear name on what our fans already love, and we can’t wait to share what’s coming in 2027.”</p></blockquote><figcaption><strong>Ken Tesler</strong>Managing Director, STR Entertainment</figcaption></figure><p>The 2027 season will bring improved seating, upgraded guest experiences, and more world-class artists to the Village Lawn. Full details, including the first artists and <span class="nb">on-sale</span> dates, will be announced in the new year.</p></div>
+ <div><div class="pair slim"><div class="f a" style="--r:0.803;"><div class="m fl" data-m="flute"><img src="img/flute.svg" width="444" height="553" alt=""></div></div><div class="f b" style="--r:0.843;"><div class="m" data-m="keys"><img src="img/keys.svg" width="396" height="470" alt=""></div></div></div><h3>About STR Entertainment</h3><p>STR Entertainment takes its name from a simple invitation: stop and smell the roses. An independent concert promoter, STR was born during the pandemic shutdown, when live music had to find new ways to reach people, producing drive-in concerts on the East Coast. STR then brought that spirit west, producing outdoor concerts at Charles Krug Winery in St. Helena, partnering on the Oxbow RiverStage concerts in downtown Napa, and producing Summer Sessions at The Meritage Resort for the past four seasons. At its heart, STR is about taking the time for what matters: great music, good company and nights worth remembering.</p>
+ <h3>About Summer Sessions Live Napa</h3><p>Summer Sessions Live Napa is a multi-genre outdoor concert series held each season on the Village Lawn at The Meritage Resort and Spa in Napa, California. Each season presents world-class performers spanning rock, jazz, R&amp;B, comedy, Latin and more, bringing world-class live entertainment to the heart of Napa Valley.</p>
+ <h3>Media Contact</h3><p>Brett Ruffenach, <br>Marketing Director, STR Entertainment<br><a href="mailto:brett@str-ent.com">brett@str-ent.com</a><br>520-904-7343</p></div></div>
 </article>
-
+<div class="f a wide" style="--r:0.712;top:7%"><div class="m" data-m="sax"><img src="img/sax.svg" width="421" height="591" alt=""></div></div><div class="f b wide" style="--r:0.633;top:27%"><div class="m fl" data-m="wine"><img src="img/wine.svg" width="378" height="597" alt=""></div></div><div class="f a wide" style="--r:1.567;top:58%;--k:1.08"><div class="m" data-m="trumpet"><img src="img/trumpet.svg" width="616" height="393" alt=""></div></div><div class="f b wide" style="--r:0.564;bottom:0"><div class="m" data-m="guitar"><img src="img/guitar.svg" width="452" height="802" alt=""></div></div></main>
 <footer>
-  <div class="wrap">
-    <a class="str" href="https://str-ent.com/"><span>Produced by</span><img src="img/str-logo.png" alt="STR Entertainment"></a>
-    <p>The Village Lawn at The Meritage Resort and Spa, Napa, California</p>
-    <p>Questions? <a href="mailto:boxoffice@summersessionslive.com">boxoffice@summersessionslive.com</a></p>
-    <p>Instagram: <a href="https://www.instagram.com/summersessionslivenapa/" target="_blank" rel="noopener">@summersessionslivenapa</a></p>
-    <p class="small">© 2026 STR Entertainment</p>
-  </div>
+ <div class="march" aria-hidden="true"><div><div class="tile"><div class="m" data-m="sax" style="left:0.0%;top:7.87%;width:16.93%"><img src="img/sax-gold.svg" width="421" height="591" alt=""></div><div class="m" data-m="wine" style="left:15.88%;top:9.83%;width:14.75%"><img src="img/wine-gold.svg" width="378" height="597" alt=""></div><div class="m" data-m="trumpet" style="left:30.07%;top:38.8%;width:24.8%"><img src="img/trumpet-gold.svg" width="616" height="393" alt=""></div><div class="m" data-m="flute" style="left:55.58%;top:15.51%;width:17.53%"><img src="img/flute-gold.svg" width="444" height="553" alt=""></div><div class="m" data-m="keys" style="left:72.32%;top:26.8%;width:15.95%"><img src="img/keys-gold.svg" width="396" height="470" alt=""></div><div class="m" data-m="guitar" style="left:85.45%;top:0.0%;width:14.55%"><img src="img/guitar-gold.svg" width="452" height="802" alt=""></div></div><div class="tile"><div class="m" data-m="sax" style="left:0.0%;top:7.87%;width:16.93%"><img src="img/sax-gold.svg" width="421" height="591" alt=""></div><div class="m" data-m="wine" style="left:15.88%;top:9.83%;width:14.75%"><img src="img/wine-gold.svg" width="378" height="597" alt=""></div><div class="m" data-m="trumpet" style="left:30.07%;top:38.8%;width:24.8%"><img src="img/trumpet-gold.svg" width="616" height="393" alt=""></div><div class="m" data-m="flute" style="left:55.58%;top:15.51%;width:17.53%"><img src="img/flute-gold.svg" width="444" height="553" alt=""></div><div class="m" data-m="keys" style="left:72.32%;top:26.8%;width:15.95%"><img src="img/keys-gold.svg" width="396" height="470" alt=""></div><div class="m" data-m="guitar" style="left:85.45%;top:0.0%;width:14.55%"><img src="img/guitar-gold.svg" width="452" height="802" alt=""></div></div><div class="tile"><div class="m" data-m="sax" style="left:0.0%;top:7.87%;width:16.93%"><img src="img/sax-gold.svg" width="421" height="591" alt=""></div><div class="m" data-m="wine" style="left:15.88%;top:9.83%;width:14.75%"><img src="img/wine-gold.svg" width="378" height="597" alt=""></div><div class="m" data-m="trumpet" style="left:30.07%;top:38.8%;width:24.8%"><img src="img/trumpet-gold.svg" width="616" height="393" alt=""></div><div class="m" data-m="flute" style="left:55.58%;top:15.51%;width:17.53%"><img src="img/flute-gold.svg" width="444" height="553" alt=""></div><div class="m" data-m="keys" style="left:72.32%;top:26.8%;width:15.95%"><img src="img/keys-gold.svg" width="396" height="470" alt=""></div><div class="m" data-m="guitar" style="left:85.45%;top:0.0%;width:14.55%"><img src="img/guitar-gold.svg" width="452" height="802" alt=""></div></div><div class="tile"><div class="m" data-m="sax" style="left:0.0%;top:7.87%;width:16.93%"><img src="img/sax-gold.svg" width="421" height="591" alt=""></div><div class="m" data-m="wine" style="left:15.88%;top:9.83%;width:14.75%"><img src="img/wine-gold.svg" width="378" height="597" alt=""></div><div class="m" data-m="trumpet" style="left:30.07%;top:38.8%;width:24.8%"><img src="img/trumpet-gold.svg" width="616" height="393" alt=""></div><div class="m" data-m="flute" style="left:55.58%;top:15.51%;width:17.53%"><img src="img/flute-gold.svg" width="444" height="553" alt=""></div><div class="m" data-m="keys" style="left:72.32%;top:26.8%;width:15.95%"><img src="img/keys-gold.svg" width="396" height="470" alt=""></div><div class="m" data-m="guitar" style="left:85.45%;top:0.0%;width:14.55%"><img src="img/guitar-gold.svg" width="452" height="802" alt=""></div></div><div class="tile"><div class="m" data-m="sax" style="left:0.0%;top:7.87%;width:16.93%"><img src="img/sax-gold.svg" width="421" height="591" alt=""></div><div class="m" data-m="wine" style="left:15.88%;top:9.83%;width:14.75%"><img src="img/wine-gold.svg" width="378" height="597" alt=""></div><div class="m" data-m="trumpet" style="left:30.07%;top:38.8%;width:24.8%"><img src="img/trumpet-gold.svg" width="616" height="393" alt=""></div><div class="m" data-m="flute" style="left:55.58%;top:15.51%;width:17.53%"><img src="img/flute-gold.svg" width="444" height="553" alt=""></div><div class="m" data-m="keys" style="left:72.32%;top:26.8%;width:15.95%"><img src="img/keys-gold.svg" width="396" height="470" alt=""></div><div class="m" data-m="guitar" style="left:85.45%;top:0.0%;width:14.55%"><img src="img/guitar-gold.svg" width="452" height="802" alt=""></div></div><div class="tile"><div class="m" data-m="sax" style="left:0.0%;top:7.87%;width:16.93%"><img src="img/sax-gold.svg" width="421" height="591" alt=""></div><div class="m" data-m="wine" style="left:15.88%;top:9.83%;width:14.75%"><img src="img/wine-gold.svg" width="378" height="597" alt=""></div><div class="m" data-m="trumpet" style="left:30.07%;top:38.8%;width:24.8%"><img src="img/trumpet-gold.svg" width="616" height="393" alt=""></div><div class="m" data-m="flute" style="left:55.58%;top:15.51%;width:17.53%"><img src="img/flute-gold.svg" width="444" height="553" alt=""></div><div class="m" data-m="keys" style="left:72.32%;top:26.8%;width:15.95%"><img src="img/keys-gold.svg" width="396" height="470" alt=""></div><div class="m" data-m="guitar" style="left:85.45%;top:0.0%;width:14.55%"><img src="img/guitar-gold.svg" width="452" height="802" alt=""></div></div></div></div>
+ <div class="in"><div><a class="str" href="https://str-ent.com/" target="_blank" rel="noopener"><span>Produced by</span><img src="img/str-white.png" width="250" height="128" alt="STR Entertainment"></a>
+ <p class="cr">© 2026 STR Entertainment</p></div>
+ <div><p>The Village Lawn at The Meritage Resort and Spa, Napa, California</p>
+ <p>Questions? <a href="mailto:boxoffice@summersessionslive.com">boxoffice@summersessionslive.com</a></p>
+ <p>Instagram: <a href="https://www.instagram.com/summersessionslivenapa/" target="_blank" rel="noopener">@summersessionslivenapa</a></p></div></div>
 </footer>
-
+<script>
+{
+/* The top row drops in and plays while the page moves. Single musicians come and go at the sides. */
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const root=document.documentElement,line=$('.line'),top=$('.top'),acts=$('.acts'),hold=$('#hold');
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),seg=(v,a,b)=>clamp((v-a)/(b-a)),mix=(a,b,t)=>a+(b-a)*t;
+const PLAYS={sax:[.8,.28],keys:[.5,.1],flute:[.3,.17],guitar:[.55,.28],trumpet:[.47,.72]};
+const row=$$('.m',line).map((e,i)=>({e,i,n:e.dataset.m,host:top}));
+const side=$$('.f').map((f,i)=>({f,e:$('.m',f),i,n:$('.m',f).dataset.m,left:f.classList.contains('a'),host:f.closest('header,section,main'),t:0,v:0,go:false}));
+let H,T,energy=0,phase=0,lastY=scrollY,last=0,beat=0,raf=0,on=false,age=9;
+const measure=()=>{
+  H=innerHeight;T=line.offsetWidth;P=strip.firstElementChild.offsetWidth||1;
+  for(const s of side){const r=s.f.getBoundingClientRect();s.show=r.width>0;s.y=r.top+scrollY;s.h=r.height;s.w=r.width}
+};
+/* one musician in the top row: u goes from 0 (above the screen) to 1 (landed) */
+const pose=(m,u)=>{
+  const fall=Math.min(1,u/.74),land=seg(u,.74,1),o=m.i*1.35;
+  const y=-(1-fall*fall)*H*.7-Math.sin(land*Math.PI)*T*.014-Math.abs(Math.sin(phase+o))*T*.016*energy;
+  const r=(1-fall)*(m.i%2?-32:28)+Math.sin(land*Math.PI*2)*(1-land)*3.5+Math.sin(phase+o)*(m.n==='flute'?1.5:2.8)*energy;
+  m.e.style.visibility=u>0?'visible':'hidden';
+  m.e.style.transform=`translateY(${y.toFixed(2)}px) rotate(${r.toFixed(3)}deg)`;
+};
+/* a musician at the side is in while its middle is well inside the screen, and leaves near the top or bottom */
+const wants=s=>{const c=(s.y+s.h/2-scrollY)/H,k=s.go?.03:0;return age>.9+s.i%4*.22&&c>.14-k&&c<.86+k};
+const stand=s=>{
+  const d=s.left?-1:1,o=s.i*2.1,out=1-s.t;
+  const x=d*out*(s.w*1.15+30),y=-Math.abs(Math.sin(phase+o))*s.h*.03*energy,r=d*out*16+Math.sin(phase+o)*3*energy;
+  s.e.style.opacity=clamp(s.t*1.6).toFixed(3);
+  s.e.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px) rotate(${r.toFixed(2)}deg)`;
+};
+const draw=()=>{row.forEach(m=>pose(m,seg(age,m.i*.13,m.i*.13+.75)));side.forEach(s=>s.show&&stand(s))};
+const note=()=>{
+  const all=[...row,...side.filter(s=>s.show&&s.t>.8)].filter(m=>{if(!PLAYS[m.n])return false;const r=m.e.getBoundingClientRect();return r.bottom>40&&r.top<H-40});
+  if(!all.length||!top.animate)return;
+  const m=all[Math.floor(Math.random()*all.length)],[a,fy]=PLAYS[m.n],fx=m.e.classList.contains('fl')?1-a:a,r=m.e.getBoundingClientRect(),b=m.host.getBoundingClientRect();
+  const x=r.left-b.left+r.width*fx,y=r.top-b.top+r.height*fy;
+  const el=new Image,size=(18+Math.random()*12)*(T>450?1.1:.9),dx=(Math.random()-.5)*70,up=60+Math.random()*70,t=(Math.random()-.5)*50;
+  el.src=`img/note${beat++%3+1}${m.host===acts?'-gold':''}.svg`;el.alt='';el.className='note';el.style.cssText=`left:${x}px;top:${y}px;height:${size}px`;m.host.append(el);
+  el.animate([{transform:'translate(-50%,-50%) scale(.2)',opacity:0},{transform:`translate(calc(-50% + ${dx*.3}px),calc(-50% - ${up*.35}px)) rotate(${t*.5}deg)`,opacity:1,offset:.25},{transform:`translate(calc(-50% + ${dx}px),calc(-50% - ${up}px)) rotate(${t}deg)`,opacity:0}],{duration:1600+Math.random()*800,easing:'ease-out'}).onfinish=()=>el.remove();
+};
+/* the photo of the lawn moves a little slower than the page */
+const lawn=$('.lawn');
+const sky=()=>{const r=lawn.parentElement.getBoundingClientRect(),c=clamp((H/2-r.top-r.height/2)/(H/2+r.height/2),-1,1);lawn.style.transform=`translateY(${(c*r.height*.045).toFixed(1)}px)`};
+/* the footer band marches across with the scroll, and each musician steps along */
+const march=$('.march'),strip=march.firstElementChild,crew=$$('.m',strip).map((e,i)=>({e,i}));
+let P=1,mx=0,mgo=0,mv=0;
+const place=()=>{
+  strip.style.transform=`translateX(${(((mx%P)+P)%P).toFixed(1)}px)`;
+  for(const m of crew){const a=mx/34+m.i*1.9;m.e.style.transform=`translateY(${(-Math.abs(Math.sin(a))*P*.022*mv).toFixed(1)}px) rotate(${(Math.sin(a)*3*mv).toFixed(2)}deg)`}
+};
+const step=dt=>{
+  const was=mx;mx+=(mgo-mx)*(1-Math.exp(-dt*4.5));if(Math.abs(mgo-mx)<.4)mx=mgo;
+  mv+=(clamp(Math.abs(mx-was)/dt/260)-mv)*(1-Math.exp(-dt*9));if(mv<.01)mv=0;
+  const r=march.getBoundingClientRect();if(r.bottom>-50&&r.top<H+50)place();
+  return mx!==mgo||mv>0;
+};
+/* past performers: rows drift, and run a little faster while you scroll */
+let rows=[],names=false,held=false,rush=0,nraf=0,nlast=0;
+const setRows=()=>{rows=$$('.rows div').map((el,i)=>{const one=el.firstElementChild;if(el.children.length<2){const k=one.cloneNode(true);k.setAttribute('aria-hidden','true');el.append(k)}return{el,w:one.offsetWidth||1,x:rows[i]?rows[i].x:-i*37%100,d:i%2?1:-1}})};
+const drift=now=>{
+  const dt=Math.min(.05,(now-nlast)/1000||.016);nlast=now;rush*=Math.exp(-dt*2.6);
+  for(const [i,r] of rows.entries()){r.x+=r.d*dt*((held?0:20+i%3*5)+rush*(innerWidth<=1000?240:420));r.x=((r.x%r.w)-r.w)%r.w;r.el.style.transform=`translateX(${r.x.toFixed(1)}px)`}
+  nraf=names&&(!held||rush>.01)?requestAnimationFrame(drift):0;
+};
+const wakeNames=()=>{if(on&&names&&!nraf){nlast=performance.now();nraf=requestAnimationFrame(drift)}};
+const tick=now=>{
+  const dt=Math.min(.034,(now-last)/1000||.016);last=now;age+=dt;
+  energy*=Math.exp(-dt*1.9);const was=Math.floor(phase/1.05);phase+=dt*(1.5+energy*7);
+  if(energy>.12&&Math.floor(phase/1.05)>was)note();
+  if(energy<.012)energy=0;
+  let busy=false;
+  for(const s of side){
+    if(!s.show)continue;
+    s.go=wants(s);const goal=s.go?1:0;
+    s.v+=((goal-s.t)*90-s.v*13)*dt;s.t+=s.v*dt;
+    if(Math.abs(goal-s.t)<.002&&Math.abs(s.v)<.02){s.t=goal;s.v=0}else busy=true;
+  }
+  if(step(dt))busy=true;
+  draw();raf=energy||busy||age<2.6?requestAnimationFrame(tick):0;
+};
+const wake=()=>{if(on&&!raf){last=performance.now();raf=requestAnimationFrame(tick)}};
+const onScroll=()=>{
+  if(!on)return;
+  const y=scrollY,d=Math.abs(y-lastY)/H;energy=clamp(energy+d*1.7);rush=clamp(rush+d*.8);lastY=y;mgo=y*1.35;sky();wake();wakeNames();
+};
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const again=()=>{measure();setRows();draw();sky();place();wake();wakeNames()};
+  on=true;root.classList.add('play');measure();setRows();age=scrollY<H*.3?0:9;energy=age?0:1;mx=mgo=scrollY*1.35;draw();sky();place();wake();
+  addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',again);addEventListener('load',again);document.fonts?.ready.then(again);
+  new IntersectionObserver(e=>{names=e[e.length-1].isIntersecting;wakeNames()}).observe(acts);
+  hold.addEventListener('click',()=>{held=!held;rush=0;hold.textContent=held?'Play names':'Pause names';wakeNames()});
+}
+}
+</script>
 </body>
 </html>
